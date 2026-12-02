@@ -13,7 +13,7 @@
 
 > 🎯 **100% 开源，100% 免费。** 代码完全公开，私有化部署无任何限制，不搞"开源"之名行收费之实。
 
-[在线演示](https://ainewsrss.waytomaster.com) · [快速开始](#docker-部署推荐) · [使用文档](#功能说明) · [问题反馈](https://github.com/tmwgsicp/ai-news-rss/issues)
+[在线演示](https://ainewsrss.waytomaster.com/?utm_source=github&utm_medium=readme&utm_campaign=ai-news-rss) · [快速开始](#docker-部署推荐) · [使用文档](#功能说明) · [问题反馈](https://github.com/tmwgsicp/ai-news-rss/issues)
 
 </div>
 
